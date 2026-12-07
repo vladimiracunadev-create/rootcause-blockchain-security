@@ -511,6 +511,7 @@ RootCause
 ├── Inspectors ─────── ¿este dispositivo se está comportando raro?
 │   ├── rootcause-windows-inspector      Rust + egui
 │   ├── rootcause-macos-inspector        Rust + egui
+│   ├── rootcause-linux-inspector        Python + Tk (alfa)
 │   ├── rootcause-web-inspector          Extensión MV3 + Node
 │   └── rootcause-mobile-inspector       Flutter
 └── Digital Assets ─── ¿este sistema de valor está bien controlado?
